@@ -8,7 +8,7 @@ Rare diseases are rare, often inherited, and can have long-term severely disabli
 
 ### Pipeline
 
-### case study
+### Case study
 
 ### FAQ
 * [中文版 Chinese edition](https://github.com/chenyu600/rdscreening/wiki/FAQ_chinese-v20151001)  
