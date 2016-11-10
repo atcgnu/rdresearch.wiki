@@ -4,11 +4,18 @@ Rare diseases are rare, often inherited, and can have long-term severely disabli
 
 ## [Content](https://github.com/chenyu600/rdscreening/wiki)
 
-### Format specification
-* [中文版 Chinese edition](https://github.com/chenyu600/rdscreening/wiki/Format_chinese_specification-v20151001)
-* [英文版 English edition](https://github.com/chenyu600/rdscreening/wiki/Format_english_specification-v20151001)
+### Strategy
+
+### Pipeline
+
+### case study
 
 ### FAQ
 * [中文版 Chinese edition](https://github.com/chenyu600/rdscreening/wiki/FAQ_chinese-v20151001)  
 * [英文版 English edition](https://github.com/chenyu600/rdscreening/wiki/FAQ_english-v20151001)
+
+
+### Format specification
+* [中文版 Chinese edition](https://github.com/chenyu600/rdscreening/wiki/Format_chinese_specification-v20151001)
+* [英文版 English edition](https://github.com/chenyu600/rdscreening/wiki/Format_english_specification-v20151001)
 
