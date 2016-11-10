@@ -1,13 +1,14 @@
-Welcome to the rdresearch wiki!
-
 # Rare Disease Research
 
-## Format specification
-* Specification for candidate file produced by `rdscreening`
+Rare diseases are rare, often inherited, and can have long-term severely disabling, most Mendelian disorders are rare diseases. Nowadays, about 8,000 Mendelian diseases and with 6–8% of people having a rare disease at some point during life. Patients suffering from a rare disease are likely to harbor causing variants, which are rare and with deleterious effects.
 
-* 介绍罕见病（单基因病）筛选流程`rdscreening`生成的候选列表格式
+## [Content](https://github.com/chenyu600/rdscreening/wiki)
+
+### Format specification
+* [中文版 Chinese edition](https://github.com/chenyu600/rdscreening/wiki/Format_chinese_specification-v20151001)
+* [英文版 English edition](https://github.com/chenyu600/rdscreening/wiki/Format_english_specification-v20151001)
 
 ### FAQ
-* Frequently asked question
+* [中文版 Chinese edition](https://github.com/chenyu600/rdscreening/wiki/FAQ_chinese-v20151001)  
+* [英文版 English edition](https://github.com/chenyu600/rdscreening/wiki/FAQ_english-v20151001)
 
-* 常见问题
